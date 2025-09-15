@@ -1,0 +1,40 @@
+[
+  {
+    "ContainingType": "EpreuveTechnique_Part2.Controllers.AnomaliesController",
+    "Method": "Get",
+    "RelativePath": "api/v1/anomalies",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matricule",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EpreuveTechnique_Part2.Controllers.BulletinsController",
+    "Method": "Get",
+    "RelativePath": "api/v1/bulletins",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matricule",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

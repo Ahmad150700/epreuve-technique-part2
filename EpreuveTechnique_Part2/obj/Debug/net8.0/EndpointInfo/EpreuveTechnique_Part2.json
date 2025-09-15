@@ -1,0 +1,52 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "EpreuveTechnique_Part2",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/v1/anomalies": {
+      "get": {
+        "tags": [
+          "Anomalies"
+        ],
+        "parameters": [
+          {
+            "name": "matricule",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/bulletins": {
+      "get": {
+        "tags": [
+          "Bulletins"
+        ],
+        "parameters": [
+          {
+            "name": "matricule",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}
